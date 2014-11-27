@@ -1,5 +1,7 @@
 # Enlaces de interés:
 
+***
+
 ## L298N:
 
 ### Tutoriales y código.
@@ -36,6 +38,8 @@ http://dorcu.com/2014/04/medidor-de-distancia-con-arduino-y-sensor-hc-sr04-ii/
 
 http://www.micropik.com/PDF/HCSR04.pdf
 http://www.electroschematics.com/wp-content/uploads/2013/07/HC-SR04-datasheet-version-2.pdf
+
+***
 
 
 
