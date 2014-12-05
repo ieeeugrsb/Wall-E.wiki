@@ -45,6 +45,6 @@ Hay que tener encuenta que los servos tienen un angulo entre 0-180º, y según l
 ##Ir desde un punto A a un punto B
 
 #Referencias
-*http://ceres.ugr.es/~angel/docencia/robin/index.htm 
-*http://www.iearobotics.com/wiki/index.php?title=Cinem%C3%A1tica_de_brazos_rob%C3%B3ticos_simples_con_Octave/Matlab
-*https://sites.google.com/site/proyectosroboticos/cinematica-inversa-ii
+* http://ceres.ugr.es/~angel/docencia/robin/index.htm 
+* http://www.iearobotics.com/wiki/index.php?title=Cinem%C3%A1tica_de_brazos_rob%C3%B3ticos_simples_con_Octave/Matlab
+* https://sites.google.com/site/proyectosroboticos/cinematica-inversa-ii
