@@ -3,13 +3,14 @@ Recoger un objeto y volver a la posición inicial
 
 #Estructura del Brazo robótico
 
+##Estructura 3D
 
 ##Servomotores
-*Brazo 2 servos torque 20 kg
-*Antebrazo 1 servo 20 kg
-*Muñeca 1 servo 10kg
-*Pinzas 2 servos 4.5 kg
-
+* Brazo 2 servos torque 20 kg
+* Antebrazo 1 servo 20 kg 
+* Muñeca 1 servo 10kg
+* Pinzas 2 servos 4.5 kg
+ 
 ##Grados de libertad
 Nuestro brazo robótico tiene un total de 3 grados de libertad.
 ![Alt text](Grados.png "Brazo grados de libertad")
@@ -20,17 +21,17 @@ Nuestro brazo robótico tiene un total de 3 grados de libertad.
 Hallar los ángulo que deben tener las articulaciones (servos) para que el efector final (Pinzas) se posicione en una posición en el plano X-Y.
 
 Dado:
--Longitud del brazo
--Longitud del antebrazo
--Longitud de la muñeca
--Ángulo Cabeceo. (ángulo del efector final)
--Posición X
--Posición Y
+* Longitud del brazo
+* Longitud del antebrazo
+* Longitud de la muñeca
+* Ángulo Cabeceo. (ángulo del efector final)
+* Posición X
+* Posición Y
 
 Se ha de hallar
--Ángulo del brazo
--Ángulo del antebrazo
--Ángulo de la muñeca
+* Ángulo del brazo
+* Ángulo del antebrazo
+* Ángulo de la muñeca
 
 Esto se resuelve con las siguiente ecuaciones:
 (poner ecuaciones)
@@ -41,6 +42,7 @@ Ejemplo de calculo de los ángulos escrito en octave/matlab:  https://github.com
 ###Limitaciones
 Hay que tener encuenta que los servos tienen un angulo entre 0-180º, y según la estructura del brazo se verán reducidos estos ángulos.
 
+##Ir desde un punto A a un punto B
 
 #Referencias
 *http://ceres.ugr.es/~angel/docencia/robin/index.htm 
