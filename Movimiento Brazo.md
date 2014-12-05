@@ -34,9 +34,9 @@ Se ha de hallar
 * Ángulo de la muñeca
 
 Esto se resuelve con las siguiente ecuaciones:
-(poner ecuaciones)
+![Alt text](ecuaciones.png "Esquema para calcular angulo de los servos")
 
-![Alt text](calculo_angulo.png "Esquema para calcular angulo de los servos")
+![Alt text](brazo.png "Esquema para calcular angulo de los servos")
 
 Ejemplo de calculo de los ángulos escrito en octave/matlab:  https://github.com/ieeeugrsb/Wall-E/blob/master/robotic-arm/Simulation/calculation%20angles.m
 ###Limitaciones
