@@ -5,15 +5,25 @@ El puente se utilizará para controlar el motor de DC que controlará el eje tra
 ## Especificaciones técnicas del puente 
 
 -Utiliza ST' L298N chip, puede directamente dos 3-30V DC motor de accionamiento y proporcionan una interfaz de salida de 5V, alimentación 5V sistema de circuitos de chip único, control de apoyo 3.3VMCU
+
 -Puede controlar fácilmente la dirección y velocidad del motor DC, también controlan el paso-a-paso 2-fase
+
 -Conductor: L298N H doble puente controlador de Motor DC IC
+
 -Impulsado por parte de la tensión de alimentación terminal: VMS 5 ~ 35V
+
 -Impulsado por parte del pico de corriente Io: 2A por puente
+
 -La parte lógica de la tensión de alimentación terminal: 4.5 ~ 7V
+
 -La parte lógica de la gama actual de funcionamiento: 0 ~ 36mAColor
+
 -Señal de control rango de voltaje de entrada: 4.5 ~ 5.5V (alto) / 0V (bajo)
+
 -Máxima potencia absorbida: 20W
+
 -Dimensiones: 2,36 x 2,17 en en x 1,02 en (6,0 cm x 5,5 cm x 2,6 cm)
+
 -Peso: 1.23 oz (35 g)
 
 ## Cómo usar el L298N con Arduino
