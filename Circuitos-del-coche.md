@@ -106,9 +106,9 @@ Se controlará la velocidad del motor con PWM Este PWM será aplicado a los pine
 
 ### Código en Arduino
 
-```arduino
-
 El programa controla la velocidad de un motor DC aplicando PWM al pin ENB del módulo L298N.
+
+```arduino
 
 /* 
 
