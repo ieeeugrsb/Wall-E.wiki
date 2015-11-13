@@ -4,7 +4,7 @@
 It receives information about the target position from [Eva Drone](https://github.com/ieeeugrsb/Eva). Once the target is known, it moves to the destination avoiding obstacles, takes the object and comes back to the original position.
 
 # Teams members
-The project leader is [@julianiei](https://github.com/pleonex)
+The project leader is [@julianiei](https://github.com/julianiei)
 
 * Robotic Arm: [@nitehack](https://github.com/nitehack), [@garred](https://github.com/garred)
 * Car: [@DavidTR](https://github.com/DavidTR), [@Borxlanja](https://github.com/Borxlanja)
