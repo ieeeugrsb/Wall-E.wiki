@@ -1,3 +1,17 @@
+# Abstract 
+
+El circuito del coche es el encargado de hacer que el coche se mueva en todas las direcciones requeridas para que el brazo se desplace hasta el objeto. Para ello se necesitan:
+
+* Dos motores para mover las ruedas traseras (que será donde se ejerza la fuerza para el movimiento).
+* Un Puente H que nos servirá para cambiar el sentido de giro de los motores y por tanto e las ruedas.
+* Un sensor de ultrasonido que nos dirá la proximidad del móvil con los diferentes obstáculos que se encuentre.
+* Placa Arduino para regir el movimiento del coche (p.ej. si se encuentra con un obstáculo que entienda que ha de detenerse y buscar otra vía de movimiento). 
+* Batería que alimente todo lo anteriormente expuesto.
+* Regulador de Tensión para obtener los voltajes adecuados para los diferentes componentes con la batería. 
+* Placa perforada para el ensamble de todos los componentes.
+
+A continuación se detalla todo lo necesario de todos los componentes para el proyecto.
+
 # Puente H
 
 El puente se utilizará para controlar el motor de DC que controlará el eje trasero del coche de la base.
