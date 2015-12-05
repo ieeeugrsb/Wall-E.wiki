@@ -6,6 +6,6 @@ It receives information about the target position from [Eva Drone](https://githu
 # Teams members
 The project leader is [@julianiei](https://github.com/julianiei)
 
-* Robotic Arm: [@nitehack](https://github.com/nitehack), [@garred](https://github.com/garred)
-* Car: [@DavidTR](https://github.com/DavidTR), [@Borxlanja](https://github.com/Borxlanja)
+* Robotic Arm: [@nitehack](https://github.com/nitehack), 
+* Car: [@julianiei](https://github.com/julianiei) 
 * Communications: [@pleonex](https://github.com/pleonex), [@JulianIEI](https://github.com/JulianIEI), [@MarioLizanaC](https://github.com/MarioLizanaC) (from Eva team)
