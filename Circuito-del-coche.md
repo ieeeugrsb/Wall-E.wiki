@@ -174,7 +174,7 @@ Es tan simple como descargar la librería que se puede encontrar en [este enlace
 
 Una vez descargada e instalada la librería para obtener la distancia con el objeto tendremos que escribir lo siguiente en el software de Arduino.
 
-`
+`arduino
 #include<Ultrasonido.h>
 Ultrasonido ultrasonido(9,8,100);
 int distancia;
