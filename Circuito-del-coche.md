@@ -168,25 +168,27 @@ Será tan fácil cómo realizar la conexión reflejada en el siguiente esquema:
 
 ![](http://panamahitek.com/wp-content/uploads/2013/02/hcsr04.png)
 
-## Software
+## Programa en Arduino
 
 Es tan simple como descargar la librería que se puede encontrar en [este enlace](http://panamahitek.com/libreria-ultrasonido-h/) y seguir los pasos que ahí se indican.
 
 Una vez descargada e instalada la librería para obtener la distancia con el objeto tendremos que escribir lo siguiente en el software de Arduino.
 
-`arduino
+```arduino
 #include<Ultrasonido.h>
 Ultrasonido ultrasonido(9,8,100);
 int distancia;
-void setup(){
+void setup()
+{
 Serial.begin(9600);
 }
-void loop(){
+void loop()
+{
 distancia=ultrasonido.Distancia();
 Serial.println(distancia);
 delay(500);
 }
-`
+```
 
 
  
