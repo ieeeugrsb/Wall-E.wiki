@@ -158,6 +158,35 @@ void loop()
 
 ```
 
+# HC-SR04: Sensor ultrasónico para Arduino
+
+El HC-SR04 es un sensor de ultrasonidos realizado específicamente para la tecnología de Arduino. Su método de actuación se basa en la emisión y recepción de sonido en ultrasonido para medir el tiempo de propagación del mismo y así la distancia a la que están los objetos.
+
+## Conexión con Arduino 
+
+Será tan fácil cómo realizar la conexión reflejada en el siguiente esquema:
+
+![](http://panamahitek.com/wp-content/uploads/2013/02/hcsr04.png)
+
+## Software
+
+Es tan simple como descargar la librería que se puede encontrar en [este enlace](http://panamahitek.com/libreria-ultrasonido-h/) y seguir los pasos que ahí se indican.
+
+Una vez descargada e instalada la librería para obtener la distancia con el objeto tendremos que escribir lo siguiente en el software de Arduino.
+
+`
+#include<Ultrasonido.h>
+Ultrasonido ultrasonido(9,8,100);
+int distancia;
+void setup(){
+Serial.begin(9600);
+}
+void loop(){
+distancia=ultrasonido.Distancia();
+Serial.println(distancia);
+delay(500);
+}
+`
 
 
  
