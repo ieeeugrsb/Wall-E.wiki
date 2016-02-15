@@ -1,5 +1,9 @@
-#Objetivo
-Recoger un objeto y volver a la posición inicial
+#Abstract
+El circuito del control del brazo será el encargado del movimiento del mismo para que recoja y suelte diversos objetos que previamente ha detectado. Para ello disponemos de:
+
+* 4 servomotores, de los que 3 servirán para mover el brazo y 1 para el uso de la pinza.
+* Arduino MEGA, para controlar el movimiento del brazo y la captura de objetos.
+* Batería que servirá para proporcionar energía a todo lo anterior expuesto.
 
 #Estructura del Brazo robótico
 
