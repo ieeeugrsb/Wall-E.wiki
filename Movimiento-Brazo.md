@@ -9,6 +9,7 @@ El circuito del control del brazo será el encargado del movimiento del mismo pa
 
 ##Estructura 3D
 
+![](filesystem:https://web.telegram.org/temporary/421315730_115617_1302900786720681588.jpg)
 ##Servomotores
 * Brazo 2 servos torque 20 kg
 * Antebrazo 1 servo 20 kg 
