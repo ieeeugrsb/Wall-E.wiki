@@ -1,7 +1,7 @@
 #Abstract
 El circuito del control del brazo será el encargado del movimiento del mismo para que recoja y suelte diversos objetos que previamente ha detectado. Para ello disponemos de:
 
-* 4 servomotores, de los que 3 servirán para mover el brazo y 1 para el uso de la pinza.
+* 6 servomotores, de los que 3 servirán para mover el brazo, 1 para que el brazo rote, 1 para el uso de la pinza y 1 para la rotación de la pinza.
 * Arduino MEGA, para controlar el movimiento del brazo y la captura de objetos.
 * Batería que servirá para proporcionar energía a todo lo anterior expuesto.
 
@@ -9,13 +9,13 @@ El circuito del control del brazo será el encargado del movimiento del mismo pa
 
 ##Estructura 3D
 
-![](filesystem:https://web.telegram.org/temporary/421315730_115617_1302900786720681588.jpg)
 ##Servomotores
 * Brazo 2 servos torque 20 kg
 * Antebrazo 1 servo 20 kg 
 * Muñeca 1 servo 10kg
 * Pinzas 2 servos 4.5 kg
- 
+
+###Especificaciones técnicas de los servomotores
 ##Grados de libertad
 Nuestro brazo robótico tiene un total de 3 grados de libertad.
 ![Alt text](Grados.png "Brazo grados de libertad")
