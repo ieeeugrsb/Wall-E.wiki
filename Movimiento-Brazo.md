@@ -18,6 +18,9 @@ El circuito del control del brazo será el encargado del movimiento del mismo pa
 ###Especificaciones técnicas de los servomotores
 
 ##Arduino MEGA
+
+Posee 54 pines digitales que funcionan como entrada/salida; 16 entradas análogas, un cristal oscilador de 16 MHz, una conexión USB, un boton de reset y una entrada para la alimentación de la placa.
+![Alt text](http://panamahitek.com/wp-content/uploads/2013/08/arduinomega2560_r3_front_450px1.jpg "Arduino Mega")
 El Arduino controlará los servomotores, así como sus ángulos de giro para que se mueva el brazo hasta el objeto detectado.
 
 ###Especificaciones técnicas de Arduino MEGA 
