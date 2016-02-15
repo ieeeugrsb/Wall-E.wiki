@@ -16,6 +16,9 @@ El circuito del control del brazo será el encargado del movimiento del mismo pa
 * Pinzas 2 servos 4.5 kg
 
 ###Especificaciones técnicas de los servomotores
+
+##Arduino MEGA
+
 ##Grados de libertad
 Nuestro brazo robótico tiene un total de 3 grados de libertad.
 ![Alt text](Grados.png "Brazo grados de libertad")
