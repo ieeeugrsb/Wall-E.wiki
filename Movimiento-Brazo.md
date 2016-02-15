@@ -18,7 +18,9 @@ El circuito del control del brazo será el encargado del movimiento del mismo pa
 ###Especificaciones técnicas de los servomotores
 
 ##Arduino MEGA
+El Arduino controlará los servomotores, así como sus ángulos de giro para que se mueva el brazo hasta el objeto detectado.
 
+###Especificaciones técnicas de Arduino MEGA 
 ##Grados de libertad
 Nuestro brazo robótico tiene un total de 3 grados de libertad.
 ![Alt text](Grados.png "Brazo grados de libertad")
