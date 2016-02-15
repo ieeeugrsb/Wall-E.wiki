@@ -45,9 +45,7 @@ Esto se resuelve con las siguiente ecuaciones:
 
 Ejemplo de calculo de los ángulos escrito en octave/matlab:  https://github.com/ieeeugrsb/Wall-E/blob/master/robotic-arm/Simulation/calculation%20angles.m
 ###Limitaciones
-Hay que tener encuenta que los servos tienen un angulo entre 0-180º, y según la estructura del brazo se verán reducidos estos ángulos.
-
-##Ir desde un punto A a un punto B
+Hay que tener en cuenta que los servos tienen un angulo entre 0-180º, y según la estructura del brazo se verán reducidos estos ángulos.
 
 #Referencias
 * http://ceres.ugr.es/~angel/docencia/robin/index.htm 
