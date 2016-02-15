@@ -20,14 +20,20 @@ El circuito del control del brazo será el encargado del movimiento del mismo pa
 ##Arduino MEGA
 
 Posee 54 pines digitales que funcionan como entrada/salida; 16 entradas análogas, un cristal oscilador de 16 MHz, una conexión USB, un boton de reset y una entrada para la alimentación de la placa.
+
 ![Alt text](http://panamahitek.com/wp-content/uploads/2013/08/arduinomega2560_r3_front_450px1.jpg "Arduino Mega")
+
 El Arduino controlará los servomotores, así como sus ángulos de giro para que se mueva el brazo hasta el objeto detectado.
+Una vez montado nos quedará un circuito parecido al de la imagen sólo que con 6 servomotores en total.
+
+![Alt text]( https://ardubasic.files.wordpress.com/2015/06/servos_brazo_robot_bb.png?w=604&h=321 "Ejemplo de circuito con servos")
 
 ###Especificaciones técnicas de Arduino MEGA 
 ##Grados de libertad
 Nuestro brazo robótico tiene un total de 3 grados de libertad.
 ![Alt text](Grados.png "Brazo grados de libertad")
 
+Los grados de libertad hacen referencia al número de movimientos independientes que se pueden realizar. En otras palabras, un grado de libertad es la capacidad de moverse o de rotar a lo largo de un eje.
 
 #Movimiento
 ##Problema cinético inverso
