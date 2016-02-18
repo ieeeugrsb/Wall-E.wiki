@@ -65,4 +65,4 @@ Hay que tener en cuenta que los servos tienen un angulo entre 0-180º, y según 
 * http://ceres.ugr.es/~angel/docencia/robin/index.htm 
 * http://www.iearobotics.com/wiki/index.php?title=Cinem%C3%A1tica_de_brazos_rob%C3%B3ticos_simples_con_Octave/Matlab
 * https://sites.google.com/site/proyectosroboticos/cinematica-inversa-ii
-* Ejemplo del movimiento de los servomotores con pulsadores.
+* Ejemplo del movimiento de los servomotores con pulsadores. http://www.web-robotica.com/arduino/sencillo-brazo-robotizado-con-2-servos-y-controlado-con-arduino-tutorial-paso-a-paso
