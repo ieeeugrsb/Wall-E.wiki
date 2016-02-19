@@ -58,8 +58,7 @@ Ejemplo de calculo de los ángulos escrito en octave/matlab:  https://github.com
 ###Limitaciones
 Hay que tener en cuenta que los servos tienen un angulo entre 0-180º, y según la estructura del brazo se verán reducidos estos ángulos.
 #Programa
-Este programa inicial, en lenguaje Arduino, funciona para que el brazo se pueda manejar a través de pulsadores.
-
+El programa inicial, en lenguaje Arduino, que funciona para que el brazo se pueda manejar a través de pulsadores, se encuentra en el apartado CODE.
 
 #Referencias
 * http://ceres.ugr.es/~angel/docencia/robin/index.htm 
