@@ -15,8 +15,6 @@ El circuito del control del brazo será el encargado del movimiento del mismo pa
 * Muñeca 1 servo 10kg
 * Pinzas 2 servos 4.5 kg
 
-###Especificaciones técnicas de los servomotores
-
 ##Arduino MEGA
 
 Posee 54 pines digitales que funcionan como entrada/salida; 16 entradas análogas, un cristal oscilador de 16 MHz, una conexión USB, un boton de reset y una entrada para la alimentación de la placa.
@@ -28,7 +26,6 @@ Una vez montado nos quedará un circuito parecido al de la imagen sólo que con 
 
 ![Alt text]( https://ardubasic.files.wordpress.com/2015/06/servos_brazo_robot_bb.png?w=604&h=321 "Ejemplo de circuito con servos")
 
-###Especificaciones técnicas de Arduino MEGA 
 ##Grados de libertad
 Nuestro brazo robótico tiene un total de 3 grados de libertad.
 ![Alt text](Grados.png "Brazo grados de libertad")
@@ -60,6 +57,9 @@ Esto se resuelve con las siguiente ecuaciones:
 Ejemplo de calculo de los ángulos escrito en octave/matlab:  https://github.com/ieeeugrsb/Wall-E/blob/master/robotic-arm/Simulation/calculation%20angles.m
 ###Limitaciones
 Hay que tener en cuenta que los servos tienen un angulo entre 0-180º, y según la estructura del brazo se verán reducidos estos ángulos.
+#Programa
+Este programa inicial, en lenguaje Arduino, funciona para que el brazo se pueda manejar a través de pulsadores.
+
 
 #Referencias
 * http://ceres.ugr.es/~angel/docencia/robin/index.htm 
