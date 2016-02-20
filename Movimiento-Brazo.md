@@ -1,7 +1,7 @@
 #Abstract
 El circuito del control del brazo será el encargado del movimiento del mismo para que recoja y suelte diversos objetos que previamente ha detectado. Para ello disponemos de:
 
-* 6 servomotores, de los que 3 servirán para mover el brazo, 1 para que el brazo rote, 1 para el uso de la pinza y 1 para la rotación de la pinza.
+* 6 servomotores: 4 servos para el control del brazo y 2 para el control de las pinzas.
 * Arduino MEGA, para controlar el movimiento del brazo y la captura de objetos.
 * Batería que servirá para proporcionar energía a todo lo anterior expuesto.
 
