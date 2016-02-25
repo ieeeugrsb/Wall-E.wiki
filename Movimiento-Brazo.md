@@ -60,6 +60,9 @@ Hay que tener en cuenta que los servos tienen un angulo entre 0-180º, y según 
 #Programa
 El programa inicial, en lenguaje Arduino, que funciona para que el brazo se pueda manejar a través de pulsadores, se encuentra en el apartado CODE.
 
+#Movimiento del brazo con pulsadores
+![Alt text](brazo_bb.png "Esquema de conexiones con pulsadores")
+
 #Referencias
 * http://ceres.ugr.es/~angel/docencia/robin/index.htm 
 * http://www.iearobotics.com/wiki/index.php?title=Cinem%C3%A1tica_de_brazos_rob%C3%B3ticos_simples_con_Octave/Matlab
