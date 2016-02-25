@@ -60,7 +60,7 @@ Hay que tener en cuenta que los servos tienen un angulo entre 0-180º, y según 
 #Programa
 El programa inicial, en lenguaje Arduino, que funciona para que el brazo se pueda manejar a través de pulsadores, se encuentra en el apartado CODE.
 
-#Movimiento del brazo con pulsadores
+##Movimiento del brazo con pulsadores
 ![Alt text](brazo_bb.png "Esquema de conexiones con pulsadores")
 
 #Referencias
